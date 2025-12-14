@@ -1,0 +1,14 @@
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\bin\Debug\net9.0\ACTIVITY 1 - 2nd Semester.exe
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\bin\Debug\net9.0\ACTIVITY 1 - 2nd Semester.deps.json
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\bin\Debug\net9.0\ACTIVITY 1 - 2nd Semester.runtimeconfig.json
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\bin\Debug\net9.0\ACTIVITY 1 - 2nd Semester.dll
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\bin\Debug\net9.0\ACTIVITY 1 - 2nd Semester.pdb
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.AssemblyInfoInputs.cache
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.AssemblyInfo.cs
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.csproj.CoreCompileInputs.cache
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.dll
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\refint\ACTIVITY 1 - 2nd Semester.dll
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.pdb
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ACTIVITY 1 - 2nd Semester.genruntimeconfig.cache
+C:\Users\ezeki\ACTIVITY 1-EZEKIEL TIMPUC C-2nd Semester\ACTIVITY 1 - 2nd Semester\obj\Debug\net9.0\ref\ACTIVITY 1 - 2nd Semester.dll
